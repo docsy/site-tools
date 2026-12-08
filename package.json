@@ -1,0 +1,12 @@
+{
+  "name": "@docsy/site-tools",
+  "version": "0.1.0-dev",
+  "license": "Apache-2.0",
+  "files": [
+    "hugo",
+    "!hugo/*.test.mjs"
+  ],
+  "scripts": {
+    "test": "node --test"
+  }
+}
